@@ -2,7 +2,7 @@
 * Non-Logged in users can not access all of the site's features.
 * Users can sign up as a new user.
 * Users can log in and log out of their account. 
-* Users can also sign in as a demo use.
+* Users can also sign in as a demo user.
 
 # **2. Photos**
 * All users can view photos posted by other users.
